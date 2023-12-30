@@ -24,3 +24,10 @@ Features yet to implement (references the endpoints in the milight-hub). NOTE; T
   - [ ] FUT089 / B8
   - [ ] FUT091 / B2
   - [ ] FUT020
+- [ ] Aliases
+  - [ ] Get all aliases
+  - [ ] Create new
+  - [ ] Update by ID
+  - [ ] Delete by ID
+  - [ ] Get backup in .bin (?)
+  - [ ] Add backup using .bin (?)
