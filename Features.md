@@ -15,9 +15,8 @@ Features yet to implement (references the endpoints in the milight-hub).
   - [ ] Overwrite settings using a file
 - [ ] Device control (remotes)
   - [ ] RGBW
-  - [ ] 
-  - [ ] 
-  - [ ] 
-  - [ ] 
-  - [ ] 
-  - [ ] 
+  - [ ] RGB+CCT
+  - [ ] RGB
+  - [ ] FUT089 / B8
+  - [ ] FUT091 / B2
+  - [ ] FUT020
