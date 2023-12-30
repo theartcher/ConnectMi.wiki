@@ -31,3 +31,5 @@ Features yet to implement (references the endpoints in the milight-hub). NOTE; T
   - [ ] Delete by ID
   - [ ] Get backup in .bin (?)
   - [ ] Add backup using .bin (?)
+- [ ] Groups
+  - [ ] Display/sort by alias, id, group etc.
