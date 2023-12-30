@@ -1,4 +1,8 @@
-Features yet to implement (references the endpoints in the milight-hub).
+Features yet to implement (references the endpoints in the milight-hub). NOTE; This is not a guaranteed list nor a final list, just a rough checklist/idea of what is being implemented. This will be updated every release.
+
+
+***
+
 
 - [ ] Saving milight-hub endpoint
 - [ ] System
