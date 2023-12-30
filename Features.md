@@ -16,3 +16,8 @@ Features yet to implement (references the endpoints in the milight-hub).
 - [ ] Device control (remotes)
   - [ ] RGBW
   - [ ] 
+  - [ ] 
+  - [ ] 
+  - [ ] 
+  - [ ] 
+  - [ ] 
