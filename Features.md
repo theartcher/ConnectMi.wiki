@@ -18,6 +18,7 @@ Features yet to implement (references the endpoints in the milight-hub). NOTE; T
   - [ ] Update/edit settings
   - [ ] Overwrite settings using a file
 - [ ] Device control (remotes)
+  - [ ] Generic (select id, alias and remote)
   - [ ] RGBW
   - [ ] RGB+CCT
   - [ ] RGB
