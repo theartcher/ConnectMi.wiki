@@ -1,0 +1,1 @@
+All major versions are exported and save to the (root)/design/(versionNumber) folder. If you want to see the W.I.P, feel free to visit the [Figma](https://www.figma.com/design/cqVdXtUq9v1g94IXMpHdp8/ConnectMi?node-id=0-1&t=e7fk4m13sJmwZJvb-1) file.
