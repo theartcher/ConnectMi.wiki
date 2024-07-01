@@ -3,6 +3,10 @@
 - [ ] (or) ❌ no new code was added.
 <br>
 
+- [ ] ✨ All code is formatted using the '[Prettier](https://prettier.io/)' optimizer.
+- [ ] (or) ❌ no new code was added.
+<br>
+
 - [ ] ✨ New code has been tested for performance and does not introduce significant slowdowns. (Check re-rendering with [Flutter's Performance View](https://docs.flutter.dev/tools/devtools/performance))
 - [ ] (or) ❌ no new code was added.
 <br>
