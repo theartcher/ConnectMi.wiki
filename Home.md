@@ -2,6 +2,9 @@ Welcome to the ConnectMi wiki!
 
 Here you can find all the documentation, designs & other ideas with regard to this mobile application.
 
+* Chris Mullin's [MiLight hub](https://github.com/sidoh/esp8266_milight_hub), the inspiration for this project.
+* [[Features]]
+* [[UI design]]
 
 # Why this mobile app?
 
